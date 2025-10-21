@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+xmlns:tools="http://schemas.android.com/tools"
+android:layout_width="match_parent"
+android:layout_height="match_parent"
+android:orientation="vertical"
+android:padding="@dimen/_16dp"
+tools:context=".NotesFragment">
+
+<EditText
+    android:id="@+id/etNote"
+    android:hint="@string/write_your_note_here"
+    style="@style/MatchParentWidthWrapHeight"
+    android:minHeight="@dimen/_100dp"
+    android:gravity="top"
+    android:background="@android:drawable/edit_text"
+    android:padding="@dimen/_8dp" />
+
+<Button
+    android:id="@+id/btnAddNote"
+    android:text="@string/add_note"
+    style="@style/MatchParentWidthWrapHeight"
+    android:layout_marginTop="@dimen/_8dp" />
+
+<TextView
+    android:id="@+id/tvEmpty"
+    android:text="@string/no_notes_yet"
+    android:visibility="gone"
+    android:layout_marginTop="@dimen/_16dp"
+ style="@style/FullWrapParent" />
+
+<androidx.recyclerview.widget.RecyclerView
+    android:id="@+id/recyclerNotes"
+    style="@style/MatchParentWidthWrapHeight"
+    android:layout_marginTop="@dimen/_12dp" />
+
+</LinearLayout>
